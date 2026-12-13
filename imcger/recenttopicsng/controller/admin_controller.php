@@ -151,10 +151,10 @@ class admin_controller
 			'user_rtng_location'			 => $user_rtng_location,
 			'user_rtng_disp_last_post'		 => $this->request->variable('user_rtng_disp_last_post', false),
 			'user_rtng_disp_first_unrd_post' => $this->request->variable('user_rtng_disp_first_unrd_post', false),
-			'user_rtng_index_topics_qty'	 => max(0, min(999, $this->request->variable('user_rtng_index_topics_qty', 5))),
-			'user_rtng_index_page_qty'		 => max(0, min(999, $this->request->variable('user_rtng_index_page_qty', 3))),
-			'user_rtng_separate_topics_qty'	 => max(0, min(999, $this->request->variable('user_rtng_separate_topics_qty', 10))),
-			'user_rtng_separate_page_qty'	 => max(0, min(999, $this->request->variable('user_rtng_separate_page_qty', 3))),
+			'user_rtng_index_topics_qty'	 => max(1, min(999, $this->request->variable('user_rtng_index_topics_qty', 5))),
+			'user_rtng_index_page_qty'		 => max(1, min(999, $this->request->variable('user_rtng_index_page_qty', 3))),
+			'user_rtng_separate_topics_qty'	 => max(1, min(999, $this->request->variable('user_rtng_separate_topics_qty', 10))),
+			'user_rtng_separate_page_qty'	 => max(1, min(999, $this->request->variable('user_rtng_separate_page_qty', 3))),
 		];
 		$sql_where = $all_user ? '' : ' WHERE user_id = ' . ANONYMOUS;
 

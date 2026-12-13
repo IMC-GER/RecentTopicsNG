@@ -78,7 +78,7 @@ class controller_common
 
 		$template_vars = [];
 
-		if (!$user_auth->acl_get('u_rtng_view'))
+		if (!$uaec && !$user_auth->acl_get('u_rtng_view'))
 		{
 			return $template_vars;
 		}

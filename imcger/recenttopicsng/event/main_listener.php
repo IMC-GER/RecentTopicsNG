@@ -112,6 +112,12 @@ class main_listener implements EventSubscriberInterface
 		{
 			$session_page_parts = explode('/', $event['row']['session_page']);
 			$site = explode('?', end($session_page_parts))[0];
+
+			if (!in_array($site, ['separate', 'simple'], true))
+			{
+				return;
+			}
+
 			$user_setting = $this->ctrl_common->get_user_setting($event['row']['user_id']);
 			$title = $this->language->lang('RTNG' . ($user_setting['user_rtng_unread_only'] ? '_UNREAD' : '') . '_TITLE');
 

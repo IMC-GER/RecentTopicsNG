@@ -89,10 +89,10 @@ class acp_listener implements EventSubscriberInterface
 			'user_rtng_location'			 => $user_rtng_location,
 			'user_rtng_disp_last_post'		 => $this->request->variable('user_rtng_disp_last_post', (bool) $event['user_row']['user_rtng_disp_last_post']),
 			'user_rtng_disp_first_unrd_post' => $this->request->variable('user_rtng_disp_first_unrd_post', (bool) $event['user_row']['user_rtng_disp_first_unrd_post']),
-			'user_rtng_index_topics_qty'	 => max(0, min(999, $this->request->variable('user_rtng_index_topics_qty', $event['user_row']['user_rtng_index_topics_qty']))),
-			'user_rtng_index_page_qty'		 => max(0, min(999, $this->request->variable('user_rtng_index_page_qty', $event['user_row']['user_rtng_index_page_qty']))),
-			'user_rtng_separate_topics_qty'	 => max(0, min(999, $this->request->variable('user_rtng_separate_topics_qty', $event['user_row']['user_rtng_separate_topics_qty']))),
-			'user_rtng_separate_page_qty'	 => max(0, min(999, $this->request->variable('user_rtng_separate_page_qty', $event['user_row']['user_rtng_separate_page_qty']))),
+			'user_rtng_index_topics_qty'	 => max(1, min(999, $this->request->variable('user_rtng_index_topics_qty', (int) $event['user_row']['user_rtng_index_topics_qty']))),
+			'user_rtng_index_page_qty'		 => max(1, min(999, $this->request->variable('user_rtng_index_page_qty', (int) $event['user_row']['user_rtng_index_page_qty']))),
+			'user_rtng_separate_topics_qty'	 => max(1, min(999, $this->request->variable('user_rtng_separate_topics_qty', (int) $event['user_row']['user_rtng_separate_topics_qty']))),
+			'user_rtng_separate_page_qty'	 => max(1, min(999, $this->request->variable('user_rtng_separate_page_qty', (int) $event['user_row']['user_rtng_separate_page_qty']))),
 		]);
 	}
 

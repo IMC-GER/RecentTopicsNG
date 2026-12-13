@@ -1,7 +1,13 @@
-## Changelog Recent Topics NG V1.2.3
+## Changelog Recent Topics NG V1.2.4
 This is a non-exhaustive (but still near complete) changelog for Recent Topics NG 1.x including release candidate versions.
 
-#### Changes since V1.2.2 (27/11/2026).
+#### Changes since V1.2.3 (13/12/2026).
+  - [Changed] Cast default vars in request.
+  - [Feature] Fallback for post without title.
+  - [Fixed] Incorrect behaviour when a link is tampered with.
+  - [Fixed] Have the guest no permission to display RTNG, the settings are not displayed in the ACP to the administrator.
+
+#### Changes since V1.2.2 (27/11/2.#026).
   - [Change] PHP and HTML code for displaying the moderation status icons has been revised.
   - [Feature] Range check for requested variables.
   - [Feature] A language variable for the screen reader has been added for the “Unread Posts” icon.
